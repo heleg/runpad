@@ -66,5 +66,6 @@ is described in the
 
 ## Favorites
 
-Press <kbd>F</kbd> in RunPad to add a favorite. Favorites are personal and live
-outside the project, so there is nothing to commit or ignore.
+Press <kbd>F</kbd> in RunPad to add a favorite, and <kbd>S</kbd> in a workspace
+to jump to the Favorites list. Favorites are personal and live outside the
+project, so there is nothing to commit or ignore.

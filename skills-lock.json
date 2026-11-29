@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "memory-and-wip": {
+      "source": "heleg/skills",
+      "commit": "35c262e377f91ebe212dce5c79e670477aa2ff63",
+      "sourceType": "github",
+      "skillPath": "skills/memory-and-wip/SKILL.md",
+      "computedHash": "8120f90e323b202f7fddbaec0efeda6cebd434ed0f35601626026ffc75ef58d9"
+    }
+  }
+}

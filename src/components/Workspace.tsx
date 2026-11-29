@@ -241,6 +241,18 @@ function Workspace({ packages, onSelect, onCopy }: WorkspaceProps) {
         }
         return;
       }
+      if (letter === "s") {
+        // Keep the cursor if the favorites are already open.
+        if (!isFavoritesSelected) {
+          setPackageIndex(FAVORITES_ROW);
+          setScriptIndex(0);
+        }
+        const isEmpty =
+          resolveFavorites([...favorites, ...pinnedFor(showHidden)], packages)
+            .length === 0;
+        setActiveColumn(isEmpty ? "packages" : "scripts");
+        return;
+      }
       if (letter === "c") {
         if (activeColumn === "scripts" && selectedRow) {
           copy(selectedRow);
@@ -311,6 +323,7 @@ function Workspace({ packages, onSelect, onCopy }: WorkspaceProps) {
       { keys: "Space", action: "Open package, view script details" },
       { keys: "C", action: "Copy the command and exit" },
       { keys: "F", action: "Add or remove a favorite" },
+      { keys: "S", action: "Go to Favorites" },
       ...(hidden.length > 0
         ? [{ keys: "H", action: "Show or hide hidden scripts" }]
         : []),

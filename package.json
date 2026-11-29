@@ -1,6 +1,6 @@
 {
   "name": "@heleg/runpad",
-  "version": "0.2.1",
+  "version": "0.3.1",
   "description": "Terminal UI for browsing and running package.json scripts in single packages and npm, Yarn, pnpm and Bun workspaces.",
   "keywords": [
     "bun",

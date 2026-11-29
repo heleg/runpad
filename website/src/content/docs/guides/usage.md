@@ -15,6 +15,7 @@ Press <kbd>?</kbd> in RunPad to see this page in short.
 | <kbd>Space</kbd>             | Open a package, view the script                                            |
 | <kbd>C</kbd>                 | Copy the command and exit                                                  |
 | <kbd>F</kbd>                 | Add or remove a favorite                                                   |
+| <kbd>S</kbd>                 | Go to Favorites (in a workspace)                                           |
 | <kbd>H</kbd>                 | Show or hide hidden scripts                                                |
 | <kbd>?</kbd>                 | Help                                                                       |
 | <kbd>Esc</kbd>, <kbd>Q</kbd> | Exit                                                                       |
